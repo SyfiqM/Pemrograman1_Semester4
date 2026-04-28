@@ -1,3 +1,5 @@
+// Program Tambahan dari pelajaran Pertemuan 7
+
 package SourcePackage.Latihan;
 
 import java.util.Scanner;
@@ -18,7 +20,6 @@ public class P7Latihan2 {
             System.out.println("Masukkan Nama Peserta:");
             nama = input.nextLine();
             
-            // Variabel kursus diatur otomatis seperti "jurusan" di kode kamu
             kursus = "Java Programming"; 
 
             System.out.println("Pilih Level Kursus:");
@@ -30,7 +31,6 @@ public class P7Latihan2 {
 
             pilih_level = input.nextInt();
 
-            // Logika switch-case yang sama dengan kode asli
             switch (pilih_level) {
                 case 1:
                     level = "Beginner";
@@ -54,7 +54,6 @@ public class P7Latihan2 {
             return;
         }
 
-        // Menampilkan output akhir
         System.out.println("\n--- Ringkasan Pendaftaran ---");
         System.out.println("Nama Peserta    : " + nama);
         System.out.println("Kursus Diambil  : " + kursus);

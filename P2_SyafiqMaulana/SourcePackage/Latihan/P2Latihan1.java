@@ -1,3 +1,5 @@
+//Latihan di Kelas 
+
 package SourcePackage.Latihan;
 
 import java.util.Scanner;

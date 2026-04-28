@@ -1,3 +1,5 @@
+//Latihan Pertemuan 7 (di Kampus)
+
 package SourcePackage.Latihan;
 
 import java.util.Scanner;
